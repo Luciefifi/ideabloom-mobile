@@ -28,3 +28,16 @@ Thumbs.db
 
 # Claude Code local settings (personal, not shared)
 .claude/settings.local.json
+
+# Expo generated files
+expo-env.d.ts
+.kotlin/
+.metro-health-check*
+
+# App signing keys (secret)
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision

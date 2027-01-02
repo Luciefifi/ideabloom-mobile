@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "ideabloom-mobile-temp",
-    "slug": "ideabloom-mobile-temp",
+    "name": "IdeaBloom",
+    "slug": "ideabloom-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "ideabloommobiletemp",
+    "scheme": "ideabloom",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
